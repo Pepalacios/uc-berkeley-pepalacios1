@@ -43,6 +43,6 @@ All three models stopped working after step 43, when a dark market shut down and
 
 Feature names came from work by Šafář et al. (2026).
 
-The code isn't included because it was written with teammates for a course.
+[The code I wrote](bitcoin-transactions/) is in this repo. My teammates' code isn't included.
 
 **Tools:** Python, pandas, scikit-learn, XGBoost, Jupyter
